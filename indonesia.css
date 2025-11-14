@@ -1,0 +1,35 @@
+#flag1{
+    background-color: rgb(0, 0, 0);
+    height: 400px;
+    width: 600px;
+    border: 3px solid black;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+}
+
+#white{
+    width: 600px;
+    height: 200px;
+    background-color: #ffffff;
+}
+
+#red{
+    width: 600px;
+    height: 200px;
+    background-color: red;
+    position: relative;
+}
+
+#top{
+    width: 200px;
+    height:100px;
+    background-color: red;
+}   
+
+#bottom{
+    width: 200px;
+    height: 100px;
+    background-color: #ffffff;
+}
